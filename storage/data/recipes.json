@@ -1,0 +1,764 @@
+[
+  {
+    "name": "Mustapapu-bataattipata",
+    "url": "https://www.sydanmerkki.fi/resepti/mustapapu-bataattipata",
+    "category": "Curries & Stews",
+    "ingredients": [
+      {
+        "item": "bataatti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 4,
+        "unit": "kpl"
+      },
+      {
+        "item": "öljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "chilijauhe",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "jeera",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "kaakaojauhe",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "savupaprika",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "suola",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "vesi",
+        "amount": 5,
+        "unit": "dl"
+      },
+      {
+        "item": "mustapapu",
+        "amount": 460,
+        "unit": "g"
+      },
+      {
+        "item": "tomaattimurska",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "sitruunamehu",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "korianteri",
+        "amount": 0.5,
+        "unit": "ruukku"
+      },
+      {
+        "item": "ruokarahka",
+        "amount": 1,
+        "unit": "dl"
+      }
+    ]
+  },
+  {
+    "name": "Bolognesekastike",
+    "url": "https://vegaanihaaste.fi/reseptit/bolognesekastike/",
+    "category": "Pasta Dishes",
+    "ingredients": [
+      {
+        "item": "pasta",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "tumma soijarouhe",
+        "amount": 2,
+        "unit": "dl"
+      },
+      {
+        "item": "rypsiöljy",
+        "amount": 0.5,
+        "unit": "dl"
+      },
+      {
+        "item": "vesi",
+        "amount": 1,
+        "unit": "dl"
+      },
+      {
+        "item": "soijakastike",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "porkkana",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 3,
+        "unit": "kpl"
+      },
+      {
+        "item": "tomaattimurska",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "item": "tuore basilika",
+        "amount": 1,
+        "unit": "dl"
+      },
+      {
+        "item": "mustapippuri",
+        "amount": 1.5,
+        "unit": "tl"
+      },
+      {
+        "item": "sokeri",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "suola",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "kaurakerma",
+        "amount": 1,
+        "unit": "dl"
+      }
+    ]
+  },
+  {
+    "name": "Pasta tofulla & pinaatilla",
+    "url": "https://ruokaboksi.fi/reseptit/pasta-tofulla-ja-pinaatilla",
+    "category": "Pasta Dishes",
+    "ingredients": [
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 2,
+        "unit": "kpl"
+      },
+      {
+        "item": "chili",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "pinaatti",
+        "amount": 1,
+        "unit": "rs"
+      },
+      {
+        "item": "marinoitu tofu",
+        "amount": 2,
+        "unit": "pkt"
+      },
+      {
+        "item": "öljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "soijakastike",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "suola",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "mustapippuri",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "juustokumina",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "kaurakerma",
+        "amount": 1,
+        "unit": "prk"
+      },
+      {
+        "item": "sitruunamehu",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "pasta",
+        "amount": 500,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "name": "Linssi-tomaattikeitto",
+    "url": "https://www.soppa365.fi/reseptit/kasvis-arjen-nopeat-keitot/linssi-tomaattikeitto",
+    "category": "Soups",
+    "ingredients": [
+      {
+        "item": "öljy",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "tomaattipyree",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "juustokumina",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "jauhettu curry",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "kuivattu punainen linssi",
+        "amount": 1.5,
+        "unit": "dl"
+      },
+      {
+        "item": "inkivääri",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "kasvisliemi",
+        "amount": 4,
+        "unit": "dl"
+      },
+      {
+        "item": "tomaattimurska",
+        "amount": 1,
+        "unit": "tlk"
+      },
+      {
+        "item": "kookosmaito",
+        "amount": 2,
+        "unit": "dl"
+      },
+      {
+        "item": "suola",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "mustapippuri",
+        "amount": 0.25,
+        "unit": "tl"
+      },
+      {
+        "item": "tuore minttu",
+        "amount": 1,
+        "unit": "kpl"
+      }
+    ]
+  },
+  {
+    "name": "Dahl",
+    "url": "https://www.k-ruoka.fi/reseptit/dahl-eli-linssimuhennos",
+    "category": "Curries & Stews",
+    "ingredients": [
+      {
+        "item": "kuivattu punainen linssi",
+        "amount": 2.5,
+        "unit": "dl"
+      },
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "öljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "inkivääri",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "garam masala",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "kurkuma",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "chilijauhe",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "suola",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "vesi",
+        "amount": 5,
+        "unit": "dl"
+      },
+      {
+        "item": "tuore korianteri",
+        "amount": 1,
+        "unit": "kpl"
+      }
+    ]
+  },
+  {
+    "name": "Kikherne-pinaatticurry (Chana Palak Masala)",
+    "url": "https://www.thefieryvegetarian.com/chickpea-spinach-curry/",
+    "category": "Curries & Stews",
+    "ingredients": [
+      {
+        "item": "auringonkukkaöljy",
+        "amount": 3,
+        "unit": "rkl"
+      },
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 4,
+        "unit": "kpl"
+      },
+      {
+        "item": "inkivääri",
+        "amount": 5,
+        "unit": "g"
+      },
+      {
+        "item": "jauhettu korianteri",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "jauhettu kurkuma",
+        "amount": 0.5,
+        "unit": "rkl"
+      },
+      {
+        "item": "jauhettu kumina",
+        "amount": 0.5,
+        "unit": "rkl"
+      },
+      {
+        "item": "cayennepippuri",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "tomaattimurska",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "keitetyt kikherneet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "kasvisliemi",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "item": "pinaatti",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "item": "suola",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "sokeri",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "garam masala",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "sitruunamehu",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "tuore korianteri",
+        "amount": 1,
+        "unit": "kpl"
+      }
+    ]
+  },
+  {
+    "name": "Tofua maapähkinäkastikkeessa",
+    "url": "https://chocochili.net/2013/04/tofua-maapahkinakastikkeessa/",
+    "category": "Asian Dishes",
+    "ingredients": [
+      {
+        "item": "kiinteä tofu",
+        "amount": 270,
+        "unit": "g"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 2,
+        "unit": "kpl"
+      },
+      {
+        "item": "rypsiöljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "maapähkinävoi",
+        "amount": 3,
+        "unit": "rkl"
+      },
+      {
+        "item": "ketjap manis -soijakastike",
+        "amount": 3,
+        "unit": "rkl"
+      },
+      {
+        "item": "sitruunamehu",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "sriracha",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "vesi",
+        "amount": 0.25,
+        "unit": "dl"
+      },
+      {
+        "item": "kevätsipuli",
+        "amount": 0.5,
+        "unit": "dl"
+      }
+    ]
+  },
+  {
+    "name": "Chili sin carne",
+    "url": "https://vegaanihaaste.fi/reseptit/chili-sin-carne/",
+    "category": "Curries & Stews",
+    "ingredients": [
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 3,
+        "unit": "kpl"
+      },
+      {
+        "item": "punainen chili",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "punainen paprika",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "porkkana",
+        "amount": 2,
+        "unit": "kpl"
+      },
+      {
+        "item": "tomaattipyree",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "juustokumina",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "savupaprikajauhe",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "agavesiirappi",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "tomaattimurska",
+        "amount": 1,
+        "unit": "prk"
+      },
+      {
+        "item": "vesi",
+        "amount": 2,
+        "unit": "dl"
+      },
+      {
+        "item": "kasvisliemikuutio",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "ruskeat pavut",
+        "amount": 1,
+        "unit": "tlk"
+      },
+      {
+        "item": "kidneypavut",
+        "amount": 1,
+        "unit": "tlk"
+      },
+      {
+        "item": "suola",
+        "amount": 1,
+        "unit": "tl"
+      }
+    ]
+  },
+  {
+    "name": "Pähkinäinen basilika-tomaattipasta",
+    "url": "https://vegaanihaaste.fi/reseptit/pahkinainen-basilika-tomaattipasta/",
+    "category": "Pasta Dishes",
+    "ingredients": [
+      {
+        "item": "suippopaprika",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "item": "cashewpähkinä",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "item": "saksanpähkinä",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "item": "miniluumutomaatti",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "item": "valkosipulin kynsi",
+        "amount": 2,
+        "unit": "kpl"
+      },
+      {
+        "item": "oliiviöljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "ravintohiivahiutale",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "suola",
+        "amount": 0.5,
+        "unit": "tl"
+      },
+      {
+        "item": "mustapippuri",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "vesi",
+        "amount": 1.5,
+        "unit": "dl"
+      },
+      {
+        "item": "pasta",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "item": "babypinaatti",
+        "amount": 0.5,
+        "unit": "dl"
+      },
+      {
+        "item": "tuore basilika",
+        "amount": 1,
+        "unit": "ruukku"
+      }
+    ]
+  },
+  {
+    "name": "Kanaton viillokki Herniksestä",
+    "url": "https://vegaanihaaste.fi/reseptit/kanaton-viillokki-herniksesta/",
+    "category": "Basic Recipes",
+    "ingredients": [
+      {
+        "item": "öljy",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "Hernis-suikale",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "item": "vesi",
+        "amount": 4,
+        "unit": "dl"
+      },
+      {
+        "item": "curryjauhe",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "kasvisliemikuutio",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "kaurakerma",
+        "amount": 2,
+        "unit": "dl"
+      },
+      {
+        "item": "sitruunamehu",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "valkopippuri",
+        "amount": 0.25,
+        "unit": "tl"
+      }
+    ]
+  },
+  {
+    "name": "Helpot soijarouhepyörykät",
+    "url": "https://chocochili.net/2023/06/helpot-soijarouhepyorykat/",
+    "category": "Basic Recipes",
+    "ingredients": [
+      {
+        "item": "sipuli",
+        "amount": 1,
+        "unit": "kpl"
+      },
+      {
+        "item": "tumma soijarouhe",
+        "amount": 2.5,
+        "unit": "dl"
+      },
+      {
+        "item": "korppujauho",
+        "amount": 1,
+        "unit": "dl"
+      },
+      {
+        "item": "perunajauho",
+        "amount": 1,
+        "unit": "rkl"
+      },
+      {
+        "item": "sipulijauhe",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "valkosipulijauhe",
+        "amount": 2,
+        "unit": "tl"
+      },
+      {
+        "item": "savupaprikajauhe",
+        "amount": 1,
+        "unit": "tl"
+      },
+      {
+        "item": "kiehuva vesi",
+        "amount": 2.5,
+        "unit": "dl"
+      },
+      {
+        "item": "soijakastike",
+        "amount": 2,
+        "unit": "rkl"
+      },
+      {
+        "item": "oliiviöljy",
+        "amount": 1,
+        "unit": "rkl"
+      }
+    ]
+  }
+]
